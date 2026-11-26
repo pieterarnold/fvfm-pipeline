@@ -1,5 +1,7 @@
 # FvFm Processing Pipeline
 
+Now superseded by packages [fvfmPy](https://github.com/garenj/fvfmPy) and [fvfmR](https://github.com/garenj/fvfmR).
+
 Semi-automated analysis of leaf disc fluorescence images from a [Walz ImagingPAM](https://www.walz.com/) fluorometer.
 
 Computes **Fv/Fm = (Fm − Fo) / Fm** for each leaf disc in a tray and exports results to CSV.
